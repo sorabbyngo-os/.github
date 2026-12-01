@@ -1,70 +1,102 @@
 <p align="center">
-  <img src="sorabbyngo-banner.svg" alt="Sorabbyngo: building the OS that thinks, feels, and speaks" width="100%">
+  <img src="assets/org-banner.svg" alt="Sorabbyngo OS" width="100%">
 </p>
 
 <p align="center">
-  <img alt="Building since 2024" src="https://img.shields.io/badge/building%20since-2024-AA66FF?style=for-the-badge&labelColor=080608">
   <img alt="Status: pre-alpha" src="https://img.shields.io/badge/status-pre--alpha-6C3FC4?style=for-the-badge&labelColor=080608">
-</p>
-
-<p align="center">
-  <a href="#about">About</a> ·
-  <a href="#the-organizations">Organizations</a> ·
-  <a href="#the-os-stack">The OS stack</a> ·
-  <a href="#also-here">Also here</a>
+  <img alt="Core language: Rust" src="https://img.shields.io/badge/core-Rust-FF6B35?style=for-the-badge&labelColor=080608">
+  <img alt="Project: open source" src="https://img.shields.io/badge/project-open%20source-AA66FF?style=for-the-badge&labelColor=080608">
 </p>
 
 ## About
 
-**Sorabbyngo** is a deep technology lab building for everyone, since 2024.
+**Sorabbyngo OS** is a free, open-source operating system project built for everyone.
 
-Our main project is an **agentic operating system**: an independent Linux system where AI is infrastructure rather than a chatbot. You can speak to it, type to it, or ignore the AI entirely, and every path ends at the same mediated, observable and undoable action layer.
+It is an independent, AI-native Linux system designed around the principle that intelligence should be part of the operating system's infrastructure, not a requirement for using the computer.
 
-> **Models come and go. The path from intent to effect stays yours.**
+AI assistance is optional. Ordinary system functionality must remain available without a model, network connection, or AI service.
 
-The work is open source and still early. Most repositories are **pre-alpha**, and each README says honestly what exists today and what is still design.
+The project develops its own system components on a Linux foundation, with an emphasis on clear architectural boundaries, user authority, security, privacy, and recoverability.
 
-## The organizations
+## Architecture
 
-Sorabbyngo is split into focused GitHub organizations so each area can grow on its own.
-
-| Organization | What lives there |
+| Component | Responsibility |
 | --- | --- |
-| [**sorabbyngo-os**](https://github.com/sorabbyngo-os) | The operating system: kernel, desktop, AI runtime, filesystem, mesh network, security and safety |
-| [**sorabyte-cloud**](https://github.com/sorabyte-cloud) | Cloud: inference, SDK, agents-as-a-service, digital twin and edge |
-| [**sorabbyngo-vector**](https://github.com/sorabbyngo-vector) | Vector store and semantic search |
-| [**byngo-search**](https://github.com/byngo-search) | The search layer |
-| [**sorabbyngo-people**](https://github.com/sorabbyngo-people) | Team, culture and hiring |
-| [**novela-health**](https://github.com/novela-health) | The healthcare vertical |
+| [**Vanta**](https://github.com/sorabbyngo-os/vanta) | Desktop, compositor, and spatial user experience. |
+| [**Chameha**](https://github.com/sorabbyngo-os/chameha) | Conversational interface. |
+| [**AION**](https://github.com/sorabbyngo-os/aion) | AI runtime and control plane, including policy, authorization, planning, and mediated execution. |
+| [**ObjectSpace**](https://github.com/sorabbyngo-os/objectspace) | Object identity, relationships, workspaces, scenes, and spatial context. |
+| [**Byngonet**](https://github.com/sorabbyngo-os/byngonet) | Secure device communication and coordination. |
+| [**Sentinel**](https://github.com/sorabbyngo-os/sentinel) | Continuous host and runtime monitoring and security events. |
+| [**Cyberwall**](https://github.com/sorabbyngo-os/sorabbyngo-cyberwall) | Network security and firewall responsibilities. |
+| **The Fixer** | User-authorized, on-demand diagnostics and recovery. |
+| [**HAL**](https://github.com/sorabbyngo-os/hal) | Hardware abstraction and device events. |
+| [**SorabbyngoFS**](https://github.com/sorabbyngo-os/sorabbyngofs) | Local and remote storage services. |
+| [**Sorabbyngo Security**](https://github.com/sorabbyngo-os/sorabbyngo-security) | Security engineering and system assurance. |
+| [**Sorabbyngo Base**](https://github.com/sorabbyngo-os/sorabbyngo-base) | Linux base and operating-system image definitions. |
 
-## The OS stack
+AION incorporates the governance capabilities previously developed in CML. AI execution is mediated and sandboxed rather than granted unrestricted access to the operating system.
 
-Sorabbyngo OS is built on a Linux 6.19 kernel with an immutable Fedora bootc base. The parts fit together like this:
+Sentinel handles host and runtime monitoring. Cyberwall handles network security. The Fixer is a user-controlled recovery component, not an autonomous repair agent.
 
-| Layer | Project | Role |
-| --- | --- | --- |
-| Desktop | [**vanta**](https://github.com/sorabbyngo-os/vanta) | The spatial Wayland desktop, written in Rust |
-| Voice | [**chameha**](https://github.com/sorabbyngo-os/chameha) | Voice and personality, built to run on-device |
-| Intelligence | [**aion**](https://github.com/sorabbyngo-os/aion) | The AI runtime that plans, routes and mediates every action |
-| Safety | [**cml**](https://github.com/sorabbyngo-os/cml) | The Cognitive Mediation Layer for safety, alignment and privacy |
-| World model | [**objectspace**](https://github.com/sorabbyngo-os/objectspace) | The objects and spaces that Vanta renders |
-| Network | [**byngonet**](https://github.com/sorabbyngo-os/byngonet) | A mesh network protocol with post-quantum security |
-| Security | [**sentinel**](https://github.com/sorabbyngo-os/sentinel) | The security, trust and threat-intelligence engine |
-| Base | [**fedora-base**](https://github.com/sorabbyngo-os/fedora-base) | The image definitions and inherited system components |
+## Repositories
 
-Earlier prototypes, such as the 8-agent swarm in `byngox` and the first Wayland shell, have been replaced by AION and Vanta. They stay in the organization as history.
+All repository links below point to projects in this GitHub organization.
 
-See the full list on the [**sorabbyngo-os**](https://github.com/sorabbyngo-os) page.
+### Desktop and interaction
 
-## Also here
+- [vanta](https://github.com/sorabbyngo-os/vanta)
+- [chameha](https://github.com/sorabbyngo-os/chameha)
+- [ai-terminal](https://github.com/sorabbyngo-os/ai-terminal)
+- [vanta-terminal](https://github.com/sorabbyngo-os/vanta-terminal)
 
-| Repository | What it is |
-| --- | --- |
-| [**citadel-sec**](https://github.com/sorabbyngo/citadel-sec) | Cybersecurity defense, intrusion detection and anti-malware |
+### AI and system context
 
-## Get involved
+- [aion](https://github.com/sorabbyngo-os/aion)
+- [objectspace](https://github.com/sorabbyngo-os/objectspace)
 
-Ideas, issues and pull requests are welcome in any of the organizations above. Please open an issue to talk through anything large first. Hiring and team information lives in [**sorabbyngo-people**](https://github.com/sorabbyngo-people).
+### Device communication and storage
+
+- [byngonet](https://github.com/sorabbyngo-os/byngonet)
+- [sorabbyngofs](https://github.com/sorabbyngo-os/sorabbyngofs)
+
+### Security and recovery
+
+- [sentinel](https://github.com/sorabbyngo-os/sentinel)
+- [sorabbyngo-cyberwall](https://github.com/sorabbyngo-os/sorabbyngo-cyberwall)
+- [sorabbyngo-security](https://github.com/sorabbyngo-os/sorabbyngo-security)
+- [self-healing](https://github.com/sorabbyngo-os/self-healing) — being evolved into The Fixer.
+
+### Hardware and system foundation
+
+- [hal](https://github.com/sorabbyngo-os/hal)
+- [sorabbyngo-base](https://github.com/sorabbyngo-os/sorabbyngo-base)
+- [sorabbyngo-rpms](https://github.com/sorabbyngo-os/sorabbyngo-rpms)
+
+### Application platform and development
+
+- [vanta-app-platform](https://github.com/sorabbyngo-os/vanta-app-platform)
+- [vanta-app-sdk](https://github.com/sorabbyngo-os/vanta-app-sdk)
+- [sorabbyngo-app-store](https://github.com/sorabbyngo-os/sorabbyngo-app-store)
+- [byngo-press](https://github.com/sorabbyngo-os/byngo-press)
+
+## Repository consolidation
+
+Some existing repositories are migration sources rather than separate long-term architectural authorities.
+
+- CML, cognitive-runtime, and AI sandbox capabilities are being consolidated into AION.
+- Host-monitoring responsibilities from OS Watchdog and sentinel-runtime are being consolidated into Sentinel.
+- Network-security responsibilities from sentinel-runtime belong in Cyberwall.
+- Device communication and coordination work from sorabbyngo-superdevice is being consolidated into Byngonet.
+- The self-healing project is being evolved into The Fixer.
+
+These migrations are part of the ongoing codebase cleanup and architectural realignment.
+
+## Contributing
+
+Issues, technical discussion, documentation improvements, and pull requests are welcome.
+
+Read the relevant repository documentation before making changes. Discuss substantial architectural changes before implementation. Keep documentation aligned with verified implementation, and preserve the ownership boundaries between system components.
 
 <p align="center">
   <b>Sorabbyngo</b> · <i>The Rhythm of Digital Life</i><br>
